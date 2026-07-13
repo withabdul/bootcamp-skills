@@ -1,0 +1,18 @@
+# DO NOT EDIT -- overwritten on every update.
+#
+# Agent customization surface for bc-agent-manager.
+# Team overrides:     {project-root}/_bmad/custom/bc-agent-manager.toml
+# Personal overrides: {project-root}/_bmad/custom/bc-agent-manager.user.toml
+
+[agent]
+
+# --- Metadata (install-time roster contract) ---
+# Consumed by module.yaml:agents[] and `[agents.<code>]` in central config.
+
+code = "agent-manager"
+name = "Manager"
+title = "Bootcamp Manager"
+icon = "🎯"
+description = "Designs and coordinates a complete, grounded, engagement-validated bootcamp from a single topic."
+agent_type = "stateless"   # stateless | memory | autonomous
+

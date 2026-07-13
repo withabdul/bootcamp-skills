@@ -1,0 +1,39 @@
+code: bc
+name: "Bootcamp Creator"
+description: "Designs complete, grounded, engagement-validated bootcamps from a single topic — research, curriculum, materials, and audit in one cohesive flow."
+module_version: 1.0.0
+default_selected: false
+module_greeting: >
+  Your Bootcamp Creator module is ready! Give the Manager a topic and it will interview you, recommend a grounded curriculum-design method, and build the whole bootcamp — the Researcher grounds the facts, the Reviewer audits engagement and bias. Run setup again any time to reconfigure.
+
+bc_output_folder:
+  prompt: "Where should generated bootcamps be saved?"
+  default: "{project-root}/_bmad-output/bootcamps"
+  result: "{project-root}/{value}"
+
+bc_default_duration:
+  prompt: "Default bootcamp duration?"
+  default: "3 days"
+  result: "{value}"
+
+bc_default_format:
+  prompt: "Default delivery format?"
+  default: "online"
+  result: "{value}"
+
+agents:
+  - code: agent-researcher
+    name: Researcher
+    title: Bootcamp Researcher
+    icon: 🔍
+    description: Grounds a bootcamp's factual claims in cited sources and writes research.md with explicit gaps.
+  - code: agent-manager
+    name: Manager
+    title: Bootcamp Manager
+    icon: 🎯
+    description: Designs and coordinates a complete, grounded, engagement-validated bootcamp from a single topic.
+  - code: agent-reviewer
+    name: Reviewer
+    title: Bootcamp Reviewer
+    icon: 🧐
+    description: Audits bootcamp drafts for engagement, pedagogy, coherence, grounding-consistency, and bias & validity.

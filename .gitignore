@@ -1,0 +1,10 @@
+node_modules/
+dist/
+_bmad_output/
+.agents/
+_bmad/
+# build-process logs (builder traces, not part of shipped module)
+**/.memlog.md
+# CM scaffolding intermediates (finals live in bc-setup/assets/)
+skills/reports/bc-temp-module.yaml
+skills/reports/bc-temp-help.csv
