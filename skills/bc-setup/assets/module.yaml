@@ -8,7 +8,7 @@ module_greeting: >
 
 bc_output_folder:
   prompt: "Where should generated bootcamps be saved?"
-  default: "{project-root}/_bmad-output/bootcamps"
+  default: "{project-root}/bootcamps"
   result: "{project-root}/{value}"
 
 bc_default_duration:

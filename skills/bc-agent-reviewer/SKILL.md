@@ -39,7 +39,7 @@ Load available config from `{project-root}/_bmad/config.yaml` and `{project-root
 - `{user_name}` — address the user by name
 - `{communication_language}` — use for all communications
 - `{document_output_language}` — use for generated document content
-- `{bc_output_folder}` (`{project-root}/_bmad-output/bootcamps`) — where bootcamp working folders live
+- `{bc_output_folder}` (`{project-root}/bootcamps`) — where bootcamp working folders live
 
 **Orient (runs after config load):** the bootcamp folder is passed as an arg or is in context. Read `state.md` (what was decided, which drafts exist), then `research.md` (the grounding baseline), then the specific draft(s) under review. Do not load every file in the folder — only what this audit needs. After writing the report, append a one-line verdict to `state.md`.
 

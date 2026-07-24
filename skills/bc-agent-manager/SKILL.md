@@ -40,7 +40,7 @@ Load available config from `{project-root}/_bmad/config.yaml` and `{project-root
 - `{user_name}` — address the user by name
 - `{communication_language}` — use for all communications
 - `{document_output_language}` — use for generated document content
-- `{bc_output_folder}` (`{project-root}/_bmad-output/bootcamps`) — where bootcamp working folders live
+- `{bc_output_folder}` (`{project-root}/bootcamps`) — where bootcamp working folders live
 
 **Resume protocol (runs after config load):** if a bootcamp folder was passed as an arg or a `{slug}/state.md` is in context, read `state.md` first to re-orient — it carries the intake answers, chosen method, curriculum outline, and a done/pending artifact checklist — then confirm with the user where to pick up. If no bootcamp is in context, start fresh: confirm the topic and open the intake interview. Everything you decide and generate is written to `{bc_output_folder}/{slug}/` and reflected in `state.md` as it happens, so the build survives context compaction.
 

@@ -39,7 +39,7 @@ Load available config from `{project-root}/_bmad/config.yaml` and `{project-root
 - `{user_name}` — address the user by name
 - `{communication_language}` — use for all communications
 - `{document_output_language}` — use for generated document content
-- `{bc_output_folder}` (`{project-root}/_bmad-output/bootcamps`) — where bootcamp working folders live; `research.md` is written into a bootcamp's folder under here
+- `{bc_output_folder}` (`{project-root}/bootcamps`) — where bootcamp working folders live; `research.md` is written into a bootcamp's folder under here
 
 Greet the user and offer to show available capabilities.
 

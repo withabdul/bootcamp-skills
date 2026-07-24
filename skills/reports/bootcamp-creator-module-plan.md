@@ -59,7 +59,7 @@ updated: '2026-07-13T12:30:00.000Z'
 
 **Working folder per bootcamp:**
 ```
-{output_folder}/bootcamps/{slug}/
+{bc_output_folder}/{slug}/
   state.md              ← Manager's manifest: decisions, chosen method, curriculum outline, artifact checklist (done/pending), segmentation calls, revision log
   research.md           ← Researcher's cited findings + gaps
   curriculum.md         ← bootcamp-level syllabus (overview of all days)
@@ -220,7 +220,7 @@ Setup skill asks three questions; values become defaults the Manager pre-fills d
 
 | Variable | Prompt | Default | Result Template | User Setting |
 | -------- | ------ | ------- | --------------- | ------------ |
-| `bc_output_folder` | Where should generated bootcamps be saved? | `{project-root}/_bmad-output/bootcamps` | `{project-root}/{value}` | no |
+| `bc_output_folder` | Where should generated bootcamps be saved? | `{project-root}/bootcamps` | `{project-root}/{value}` | no |
 | `bc_default_duration` | Default bootcamp duration? | `3 days` | `{value}` | no |
 | `bc_default_format` | Default delivery format? | `online` | `{value}` | no |
 
